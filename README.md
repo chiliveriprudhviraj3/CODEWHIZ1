@@ -12,8 +12,8 @@
 ## 📋 Academic Project Information
 * **Project Title:** CodeWhiz — Coding Habit Monitor
 * **PBL Domain:** Python Programming
-* **Submitted By:** K. Tejaswini (Roll Number: `25X05A6206`)
-* **Project Guide:** Mr. Praveen
+* **Submitted By:** Ch.Prudhviraj (Roll Number: `25X05A6203`)
+* **Project Guide:** Mrs.VV Lakshmi Swthi
 * **Department:** Department of Cybersecurity, Narsimha Reddy Engineering College (NRCM)
 * **Academic Year:** 2026–2027 (III B.Tech – I Semester)
 
